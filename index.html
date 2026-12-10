@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glance Privacy Policy</title>
+<style>
+  :root { --bg:#0A0E0F; --surface:#161B1D; --border:#2A3134; --text:#E0E3E4; --muted:#9AA7AC; --accent:#00E5C7; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#FFFFFF; --surface:#F2F6F6; --border:#D5DDDF; --text:#14201F; --muted:#5A6A6E; --accent:#007F6D; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.65 -apple-system, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; letter-spacing:-0.01em; }
+  h2 { font-size:1.25rem; margin:40px 0 8px; padding-top:8px; border-top:1px solid var(--border); }
+  h3 { font-size:1rem; margin:22px 0 4px; color:var(--accent); }
+  p, li { color:var(--text); }
+  ul { padding-left:22px; }
+  li { margin:6px 0; }
+  .meta { color:var(--muted); margin:0 0 24px; }
+  .summary { background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--accent);
+             border-radius:10px; padding:16px 20px; margin:24px 0; }
+  .summary h2 { border:0; margin:0 0 8px; padding:0; font-size:1.1rem; }
+  a { color:var(--accent); }
+  footer { margin-top:48px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Glance Privacy Policy</h1>
+<p class="meta">Effective date: 6 December 2026</p>
+
+<div class="summary">
+  <h2>The short version</h2>
+  <ul>
+    <li>Glance works on your device. Your scans, your history and the codes you create are stored only on your phone, in encrypted storage.</li>
+    <li>We don't run servers that receive your scans. We don't sell your data, show ads, or track you across apps.</li>
+    <li>A few features contact outside services (map tiles, address lookup, the websites behind links you open, and Google's scanning and Firebase components). This policy lists exactly what and when.</li>
+    <li>You can delete everything at any time from <strong>Settings &rarr; Clear all data</strong>.</li>
+  </ul>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Glance ("the app", "we") is a QR code and barcode scanner and generator for Android, published by
+Creative Anonymous. You can reach us at
+<a href="mailto:creativeanonymous.786@gmail.com">creativeanonymous.786@gmail.com</a>.</p>
+
+<h2>2. What Glance does with your information</h2>
+
+<h3>Camera and scanned content</h3>
+<p>Glance uses your camera to read QR codes and barcodes. Camera images are processed on your device in real time and are not saved or uploaded. What a code contains (for example a link, a Wi-Fi network name and password, contact details, an event, or plain text) is saved to your scan history on your device so you can find it again. If you choose a photo from your gallery to scan, the photo is read on your device to look for a code; Glance does not copy or upload it.</p>
+
+<h3>Location (optional)</h3>
+<p>Glance only asks for location when a feature needs it:</p>
+<ul>
+  <li>When you scan a Wi-Fi or contact code, Glance may record roughly where you scanned it. This is saved in that scan's history entry on your device.</li>
+  <li>When you tap "use my current location" in the map picker.</li>
+  <li>When you tap "Use Current Network" in the Wi-Fi code generator. Android requires location permission before any app can read the name of the Wi-Fi network you are connected to.</li>
+</ul>
+<p>If you decline, those features simply don't work; the rest of the app is unaffected.</p>
+
+<h3>Contacts</h3>
+<p>When you tap "Save Contact", Glance creates a new contact on your phone. Android groups reading and writing contacts under one permission, but Glance does not read, copy or upload your existing contacts.</p>
+
+<h3>Photos</h3>
+<p>Glance uses Android's photo picker so that you choose which photo to scan. When you save a QR code image you created, it is written to your gallery. Share and export actions hand data to the app you choose.</p>
+
+<h3>Codes you create and your settings</h3>
+<p>Codes you create are saved on your device (encrypted) so you can reopen them under "My Codes". Your preferences, such as the Vibrate toggle, are also stored on your device.</p>
+
+<h3>Anonymous identifier</h3>
+<p>Glance uses Firebase Authentication to create a random anonymous ID. It contains no name, email address or phone number. It exists so that features such as backup and sync can be added later without losing your data. At present your scans are not uploaded or linked to this ID. Firebase may process technical information such as your IP address and device or app details in order to operate this service.</p>
+
+<h3>Diagnostics from Google components</h3>
+<p>Glance uses Google ML Kit to read codes. The reading itself happens on your device, but Google may collect limited usage and performance information from this component. See Google's ML Kit and Firebase privacy documentation for details. Glance does not include its own analytics, crash-reporting or advertising tools.</p>
+
+<h2>3. Connections triggered by what you do</h2>
+<ul>
+  <li><strong>Links you open.</strong> When you open the result for a scanned link, Glance asks Google's favicon service for the site's icon. This sends Google the link's domain name (for example <em>example.com</em>, not the full address) along with your IP address, as with any web request. Glance may also contact the website behind a link to check what kind of file it points to; that check does not download the file, and the site can see your IP address like any site you visit. Links that look suspicious are not contacted for either purpose.</li>
+  <li><strong>Maps.</strong> Map previews and the map picker load map images from Geoapify, a map service that uses OpenStreetMap data. Geoapify receives your IP address and the area of the map you are viewing.</li>
+  <li><strong>Address lookup.</strong> To turn coordinates into a place name, or an event location into coordinates, Glance uses your device's geocoding service, which sends the coordinates or text to its provider (usually Google).</li>
+  <li><strong>Apps you choose.</strong> Actions like Open, Call, Message, Email, WhatsApp, Maps and Add to Calendar hand off to other apps on your phone. Their own privacy policies apply once you are there.</li>
+</ul>
+
+<h2>4. Permissions Glance may ask for</h2>
+<ul>
+  <li><strong>Camera</strong> &ndash; to scan codes.</li>
+  <li><strong>Flashlight</strong> &ndash; to light up a code in low light.</li>
+  <li><strong>Location</strong> &ndash; as described in section 2.</li>
+  <li><strong>Contacts</strong> &ndash; to save a contact you choose.</li>
+  <li><strong>Photos / media</strong> &ndash; to scan a photo and to save images of codes you create.</li>
+  <li><strong>Wi-Fi state</strong> &ndash; to show Wi-Fi details for the network you are connected to.</li>
+  <li><strong>Internet</strong> &ndash; for the connections listed in section 3.</li>
+</ul>
+<p>You can change or revoke any permission at any time in your phone's Settings &rarr; Apps &rarr; Glance &rarr; Permissions.</p>
+
+<h2>5. How your data is stored and protected</h2>
+<p>Your scan history and the codes you create are stored on your device in an encrypted database. The encryption key is kept in Android's secure key storage. No system is perfectly secure, so please also keep your device locked and up to date.</p>
+
+<h2>6. Who we share data with</h2>
+<p>We do not sell or rent your information, and Glance contains no advertising. We do not receive your scans. Data leaves your device only in the ways described in sections 2 and 3, or when you share or export something yourself.</p>
+
+<h2>7. Your choices and controls</h2>
+<ul>
+  <li>Delete a single scan from History (swipe it away, or use Undo within a few seconds if you change your mind).</li>
+  <li>Delete everything with <strong>Settings &rarr; Clear all data</strong>, or delete saved codes from "My Codes".</li>
+  <li>Export your history with <strong>Settings &rarr; Export scan history</strong>.</li>
+  <li>Uninstalling the app removes the data stored on your device.</li>
+</ul>
+<p>Because your scans are kept on your device and not on our servers, we cannot recover them if you delete them. To ask us to delete the anonymous ID associated with your installation, contact us at <a href="mailto:creativeanonymous.786@gmail.com">creativeanonymous.786@gmail.com</a>.</p>
+
+<h2>8. How long we keep data</h2>
+<p>Data on your device stays until you delete it or uninstall the app.</p>
+
+<h2>9. About scanned codes</h2>
+<p>A QR code can contain anything, including links to harmful sites. Glance checks links for common warning signs and tells you when something looks off, but this cannot guarantee that a link is safe. Please use your own judgment before opening links or acting on what a code says.</p>
+
+<h2>10. Children</h2>
+<p>Glance is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If we change this policy we will update the date at the top. If we ever add features that change how your data is handled, such as accounts, cloud sync or advertising, we will update this policy and tell you in the app before those features take effect.</p>
+
+<h2>12. Your rights</h2>
+<p>Depending on where you live, you may have rights over your personal information, such as access, correction or deletion. Most of your data is on your own device and under your control through the settings described above. For anything else, contact us at <a href="mailto:creativeanonymous.786@gmail.com">creativeanonymous.786@gmail.com</a>.</p>
+
+<h2>13. Contact</h2>
+<p>Creative Anonymous<br>
+Email: <a href="mailto:creativeanonymous.786@gmail.com">creativeanonymous.786@gmail.com</a></p>
+
+<footer>Glance &ndash; Privacy Policy</footer>
+</main>
+</body>
+</html>
